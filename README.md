@@ -8,3 +8,13 @@
 - 📫 联系：见我自己的网页啦
 - 🎓 身份：已进行 GitHub 学生认证
 - ⚡ 小介绍：这里放着我的自托管小网页
+
+---
+
+## 📄 许可协议
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+本仓库的原创内容依据 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) 发布，版权归张阳城（Zhang Yangcheng）所有。完整条款、使用条件及排除方定义以根目录的 `LICENSE` 为准。
+
+MITNC-1.0 是 source-available 许可，并非 OSI 认可的开源许可证。
