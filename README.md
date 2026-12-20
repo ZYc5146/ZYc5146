@@ -1,4 +1,4 @@
-[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded-large.svg)](https://github.com/delip/declauded)
 
 ## Hi there 👋
 
