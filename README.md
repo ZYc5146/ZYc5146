@@ -1,3 +1,5 @@
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
 ## Hi there 👋
 
 一名普通学生，GitHub 纯兴趣闲逛使用～
